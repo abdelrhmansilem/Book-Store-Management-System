@@ -12,7 +12,7 @@ The program runs a short, predefined example. It does not need an interactive me
 
 ## 2. Project Requirements
 
-- Put all C++ code in **one file: `Main.cpp`**. Do not create additional `.cpp` or `.h` files.
+- Put all C++ code in **one file: `Guide.cpp`**. Do not create additional `.cpp` or `.h` files.
 - Keep this plan in `Plan.md`. It is documentation, not a C++ source file.
 - Implement the Linked List, Stack, and Queue manually using nodes and pointers. Do not use `std::list`, `std::stack`, or `std::queue`.
 - Use `std::string` for book titles and customer names.
@@ -36,7 +36,7 @@ No interactive menu, database, GUI, login system, transaction history, or receip
 
 ## 4. Work Distribution — Five People
 
-Everyone works on a separate section of the same `Main.cpp` file. Agree on the shared names and function signatures before combining the sections. Arrange the code in dependency order: `Customer`, `CopyStack`, `BookNode`, `Inventory`, `CheckoutQueue`, bookstore system, then `main()`.
+Everyone works on a separate section of the same `Guide.cpp` file. Agree on the shared names and function signatures before combining the sections. Arrange the code in dependency order: `Customer`, `CopyStack`, `BookNode`, `Inventory`, `CheckoutQueue`, bookstore system, then `main()`.
 
 ### Person 1 — CopyStack (Stack)
 
@@ -93,7 +93,7 @@ If the requested book is missing or out of stock, print a short message and do n
 
 ### Person 5 — `main()` and Integration
 
-Write the small predefined demonstration in `main()` and help combine the sections in `Main.cpp`.
+Write the small predefined demonstration in `main()` and help combine the sections in `Guide.cpp`.
 
 - Add a few books, copies, and customers.
 - Display the inventory and Queue, process customers, then display the remaining stock and sales totals.
@@ -124,4 +124,4 @@ Before presenting the project, check that:
 
 ## 7. File and Run Note
 
-`Plan.md` is a Markdown document and must not be passed to the C++ compiler or linker. The program's C++ source is `Main.cpp`; the run configuration should use that source file only. The reported linker error indicates that `Plan.md` was passed to the linker as if it were a C++ input file. Editing this plan does not change the run configuration.
+`Plan.md` is a Markdown document and must not be passed to the C++ compiler or linker. The program's C++ source is `Guide.cpp`; the run configuration should use that source file only. The reported linker error indicates that `Plan.md` was passed to the linker as if it were a C++ input file. Editing this plan does not change the run configuration.
